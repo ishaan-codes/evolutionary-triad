@@ -1,0 +1,12 @@
+# Kaggle Benchmarks Env
+.env
+__pycache__/
+*.run.json
+
+# IDE / System
+.vscode/
+.idea/
+.DS_Store
+
+# Images
+kaggle_thumbnail_560x280.png
